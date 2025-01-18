@@ -31,7 +31,7 @@
   - Offrir un cadre unifié pour le traitement par lots, le streaming, et l'apprentissage automatique.
 - Spark est devenu open source en 2010 et a été adopté par Apache en 2013.
 
----
+
 
 ## **Concepts de Traitement Distribué et Parallèle**
 
@@ -48,7 +48,6 @@
 - Utilisation combinée avec le traitement distribué dans Spark :
   - Parallélisation sur chaque machine pour optimiser l'utilisation des ressources (CPU, mémoire).
 
----
 
 ## **Avantages de Spark par Rapport à MapReduce**
 
@@ -72,8 +71,6 @@
 4. **Tolérance aux pannes** :
 
    - Utilisation des RDD (Resilient Distributed Datasets) pour garantir la résilience des données.
-
----
 
 ## **Architecture Spark**
 
@@ -103,7 +100,7 @@
    - Gestionnaire de ressources pour le cluster.
    - Types : YARN, Mesos, Kubernetes.
 
----
+
 
 ### **Composants Logiciels**
 
@@ -127,7 +124,6 @@
 
    - API pour l'analyse de graphes.
 
----
 
 ## **Modes de Déploiement de Spark**
 
@@ -151,7 +147,6 @@
 
    - Orchestration des conteneurs pour déployer et gérer Spark dans des environnements cloud-native.
 
----
 
 ## **Conclusion**
 
